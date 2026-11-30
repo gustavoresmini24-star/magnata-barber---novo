@@ -1,0 +1,19 @@
+{
+    "name": "magnata-barber",
+    "version": "1.0.0",
+    "description": "Site full-stack da Magnata Barber",
+    "main": "backend/server.js",
+    "scripts": {
+        "start": "node backend/server.js",
+        "dev": "nodemon backend/server.js"
+    },
+    "dependencies": {
+        "@supabase/supabase-js": "^2.119.2",
+        "dotenv": "^16.6.1",
+        "express": "^4.21.2",
+        "mssql": "^11.0.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.9"
+    }
+}

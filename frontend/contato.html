@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Magnata Barber</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #101010;
+            color: #fff;
+        }
+
+        header {
+            min-height: 85px;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #101010;
+            border-bottom: 1px solid #3c3020;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            font-weight: bold;
+            color: #c9a45c;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #ddd;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #c9a45c;
+        }
+
+        .banner {
+            padding: 75px 8%;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,.85), rgba(0,0,0,.85)),
+            url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80') center/cover;
+        }
+
+        .banner p {
+            color: #c9a45c;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .banner h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 45px;
+            margin-top: 15px;
+        }
+
+        .banner h1 span {
+            color: #c9a45c;
+        }
+
+        .contato-container {
+            max-width: 1100px;
+            margin: 70px auto;
+            padding: 0 25px;
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 50px;
+        }
+
+        .informacoes h2,
+        .formulario h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .informacoes h2 span,
+        .formulario h2 span {
+            color: #c9a45c;
+        }
+
+        .informacoes p {
+            color: #aaa;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            background: #1d1d1d;
+            border-left: 3px solid #c9a45c;
+            padding: 18px;
+            margin-bottom: 15px;
+        }
+
+        .info-item h3 {
+            color: #c9a45c;
+            font-size: 14px;
+            margin-bottom: 7px;
+        }
+
+        .info-item p {
+            margin: 0;
+            color: #ccc;
+        }
+
+        .formulario {
+            background: #1d1d1d;
+            padding: 35px;
+            border: 1px solid #383838;
+        }
+
+        .campo {
+            margin-bottom: 20px;
+        }
+
+        .campo label {
+            display: block;
+            color: #ddd;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 9px;
+        }
+
+        .campo input,
+        .campo textarea {
+            width: 100%;
+            padding: 14px;
+            background: #111;
+            border: 1px solid #444;
+            color: white;
+            outline: none;
+            font-family: inherit;
+            font-size: 13px;
+            border-radius: 2px;
+        }
+
+        .campo input:focus,
+        .campo textarea:focus {
+            border-color: #c9a45c;
+        }
+
+        .campo textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        .botao {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            background: #c9a45c;
+            color: #111;
+            font-weight: 800;
+            font-size: 12px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .botao:hover {
+            background: #e1c17e;
+        }
+
+        footer {
+            background: #080808;
+            padding: 35px 8%;
+            text-align: center;
+            border-top: 1px solid #3c3020;
+        }
+
+        footer p {
+            color: #888;
+            font-size: 12px;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .contato-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">MAGNATA<span>.</span></a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="contato.html">Contato</a>
+            <a href="login.html">Área do Cliente</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <p>Estamos à disposição</p>
+        <h1>Entre em <span>Contato</span></h1>
+    </section>
+
+    <main class="contato-container">
+
+        <section class="informacoes">
+            <h2>Fale com a <span>Magnata</span></h2>
+
+            <p>
+                Tem alguma dúvida ou deseja conhecer melhor nossos serviços?
+                Envie uma mensagem. Será um prazer atender você.
+            </p>
+
+            <div class="info-item">
+                <h3>📍 Endereço</h3>
+                <p>Consulte nosso endereço de atendimento.</p>
+            </div>
+
+            <div class="info-item">
+                <h3>📞 Telefone</h3>
+                <p>Entre em contato pelos nossos canais de atendimento.</p>
+            </div>
+
+            <div class="info-item">
+                <h3>🕒 Atendimento</h3>
+                <p>Consulte os horários disponíveis.</p>
+            </div>
+        </section>
+
+        <section class="formulario">
+            <h2>Envie sua <span>mensagem</span></h2>
+
+            <form id="formContato">
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome"
+                           placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone"
+                           placeholder="(00) 00000-0000">
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem"
+                              placeholder="Escreva sua mensagem..." required></textarea>
+                </div>
+
+                <button type="submit" class="botao">
+                    Enviar mensagem
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="index.html" class="logo">MAGNATA<span>.</span></a>
+        <p>© 2026 Magnata Barber. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/contato.js"></script>
+
+</body>
+</html>

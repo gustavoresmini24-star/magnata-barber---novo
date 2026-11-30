@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo | Magnata Barber</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #101010;
+            color: #fff;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #080808;
+            border-bottom: 1px solid #3c3020;
+        }
+
+        .logo {
+            color: #c9a45c;
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        .voltar {
+            color: #c9a45c;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 0 25px;
+        }
+
+        .titulo {
+            margin-bottom: 35px;
+        }
+
+        .titulo p {
+            color: #c9a45c;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .titulo h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+        }
+
+        .titulo h1 span {
+            color: #c9a45c;
+        }
+
+        .painel {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 25px;
+        }
+
+        .formulario,
+        .lista {
+            background: #1d1d1d;
+            border: 1px solid #383838;
+            padding: 28px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #c9a45c;
+            font-size: 23px;
+            margin-bottom: 25px;
+        }
+
+        .campo {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 8px;
+            color: #ddd;
+            font-weight: 600;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 13px;
+            background: #111;
+            border: 1px solid #444;
+            color: white;
+            outline: none;
+            font-family: inherit;
+            font-size: 13px;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #c9a45c;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 85px;
+        }
+
+        button {
+            cursor: pointer;
+            font-family: inherit;
+            border: none;
+            font-weight: 700;
+            transition: .3s;
+        }
+
+        .btn-principal {
+            width: 100%;
+            padding: 14px;
+            background: #c9a45c;
+            color: #111;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        .btn-principal:hover {
+            background: #e1c17e;
+        }
+
+        .tabela-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 450px;
+        }
+
+        th,
+        td {
+            padding: 14px 10px;
+            text-align: left;
+            border-bottom: 1px solid #383838;
+            font-size: 12px;
+        }
+
+        th {
+            color: #c9a45c;
+            text-transform: uppercase;
+        }
+
+        td {
+            color: #ddd;
+        }
+
+        .acoes {
+            display: flex;
+            gap: 8px;
+        }
+
+        .editar {
+            background: #c9a45c;
+            color: #111;
+            padding: 8px 10px;
+        }
+
+        .excluir {
+            background: #9e3030;
+            color: white;
+            padding: 8px 10px;
+        }
+
+        .editar:hover,
+        .excluir:hover {
+            opacity: .8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            font-size: 12px;
+            border-top: 1px solid #302719;
+            margin-top: 70px;
+        }
+
+        @media (max-width: 800px) {
+            .painel {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                padding: 20px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">MAGNATA<span>.</span></a>
+        <a href="index.html" class="voltar">Voltar ao site</a>
+    </header>
+
+    <main>
+
+        <div class="titulo">
+            <p>Área restrita</p>
+            <h1>Painel <span>Administrativo</span></h1>
+        </div>
+
+        <div class="painel">
+
+            <section class="formulario">
+                <h2>Gerenciar serviços</h2>
+
+                <form id="formServico">
+
+                    <input type="hidden" id="servicoId">
+
+                    <div class="campo">
+                        <label for="nome">Nome do serviço</label>
+                        <input type="text" id="nome" required
+                               placeholder="Ex.: Corte masculino">
+                    </div>
+
+                    <div class="campo">
+                        <label for="descricao">Descrição</label>
+                        <textarea id="descricao" required
+                                  placeholder="Descreva o serviço"></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="preco">Preço (R$)</label>
+                        <input type="number" id="preco" min="0"
+                               step="0.01" required placeholder="40.00">
+                    </div>
+
+                    <button type="submit" class="btn-principal">
+                        Salvar serviço
+                    </button>
+
+                </form>
+            </section>
+
+            <section class="lista">
+                <h2>Serviços cadastrados</h2>
+
+                <div class="tabela-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Preço</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tabelaServicos">
+                            <tr>
+                                <td colspan="3">Carregando serviços...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 Magnata Barber - Painel Administrativo
+    </footer>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

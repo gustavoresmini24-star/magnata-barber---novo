@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Magnata Barber</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Montserrat', sans-serif;
+            background:
+                linear-gradient(rgba(0,0,0,.87), rgba(0,0,0,.9)),
+                url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80') center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+            color: white;
+        }
+
+        .cadastro-container {
+            width: 100%;
+            max-width: 520px;
+            background: #171717;
+            padding: 40px;
+            border: 1px solid #6d5832;
+            box-shadow: 0 15px 50px rgba(0,0,0,.5);
+        }
+
+        .logo {
+            display: block;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 31px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: #c9a45c;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        .subtitulo {
+            text-align: center;
+            color: #aaa;
+            font-size: 12px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #c9a45c;
+        }
+
+        .campo {
+            margin-bottom: 17px;
+        }
+
+        label {
+            display: block;
+            color: #ddd;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            background: #0e0e0e;
+            border: 1px solid #444;
+            color: white;
+            outline: none;
+            font-family: inherit;
+            font-size: 13px;
+        }
+
+        input:focus {
+            border-color: #c9a45c;
+        }
+
+        .botao {
+            width: 100%;
+            padding: 15px;
+            margin-top: 10px;
+            background: #c9a45c;
+            border: none;
+            color: #111;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .botao:hover {
+            background: #e1c17e;
+        }
+
+        .links {
+            text-align: center;
+            color: #aaa;
+            font-size: 12px;
+            margin-top: 25px;
+        }
+
+        .links a {
+            color: #c9a45c;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .voltar {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #aaa;
+            font-size: 12px;
+            text-decoration: none;
+        }
+
+        .voltar:hover {
+            color: #c9a45c;
+        }
+
+        @media (max-width: 500px) {
+            .cadastro-container {
+                padding: 30px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="cadastro-container">
+
+        <a href="index.html" class="logo">
+            MAGNATA<span>.</span>
+        </a>
+
+        <p class="subtitulo">Faça parte da experiência Magnata</p>
+
+        <h1>Crie sua <span>conta</span></h1>
+
+        <form id="formCadastro">
+
+            <div class="campo">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome"
+                       placeholder="Digite seu nome completo" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Digite seu e-mail" required>
+            </div>
+
+            <div class="campo">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone"
+                       placeholder="(00) 00000-0000" required>
+            </div>
+
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha"
+                       placeholder="Crie uma senha" minlength="6" required>
+            </div>
+
+            <div class="campo">
+                <label for="confirmarSenha">Confirmar senha</label>
+                <input type="password" id="confirmarSenha"
+                       name="confirmarSenha"
+                       placeholder="Digite novamente sua senha"
+                       minlength="6" required>
+            </div>
+
+            <button type="submit" class="botao">
+                Criar minha conta
+            </button>
+
+        </form>
+
+        <div class="links">
+            Já possui cadastro?
+            <a href="login.html">Fazer login</a>
+        </div>
+
+        <a href="index.html" class="voltar">
+            ← Voltar para a página inicial
+        </a>
+
+    </main>
+
+    <script>
+        document.getElementById('formCadastro').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const senha = document.getElementById('senha').value;
+            const confirmarSenha = document.getElementById('confirmarSenha').value;
+
+            if (senha !== confirmarSenha) {
+                alert('As senhas não coincidem!');
+                return;
+            }
+
+            alert('A tela está pronta, mas o cadastro ainda precisa ser conectado ao banco de dados.');
+        });
+    </script>
+
+</body>
+</html>

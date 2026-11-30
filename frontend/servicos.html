@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços | Magnata Barber</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #101010;
+            color: #fff;
+        }
+
+        header {
+            min-height: 85px;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #101010;
+            border-bottom: 1px solid #3c3020;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            font-weight: bold;
+            color: #c9a45c;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #ddd;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #c9a45c;
+        }
+
+        .banner {
+            padding: 90px 8%;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,.8), rgba(0,0,0,.8)),
+            url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80') center/cover;
+        }
+
+        .banner p {
+            color: #c9a45c;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .banner h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-top: 15px;
+        }
+
+        .banner h1 span {
+            color: #c9a45c;
+        }
+
+        .conteudo {
+            padding: 80px 8%;
+        }
+
+        .titulo {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .titulo h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+        }
+
+        .titulo h2 span {
+            color: #c9a45c;
+        }
+
+        .titulo p {
+            color: #aaa;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        .servicos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: #1d1d1d;
+            border: 1px solid #383838;
+            padding: 35px 25px;
+            text-align: center;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #c9a45c;
+        }
+
+        .icone {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: #c9a45c;
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #aaa;
+            font-size: 13px;
+            min-height: 60px;
+            margin-bottom: 20px;
+        }
+
+        .preco {
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .observacao {
+            text-align: center;
+            color: #888;
+            font-size: 12px;
+            margin-top: 35px;
+        }
+
+        .botao {
+            display: inline-block;
+            background: #c9a45c;
+            color: #111;
+            padding: 14px 25px;
+            margin-top: 35px;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: .3s;
+        }
+
+        .botao:hover {
+            background: #e1c17e;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            background: #080808;
+            padding: 35px 8%;
+            text-align: center;
+            border-top: 1px solid #3c3020;
+        }
+
+        footer p {
+            color: #888;
+            font-size: 12px;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 800px) {
+            .servicos-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .servicos-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .banner h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">MAGNATA<span>.</span></a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="contato.html">Contato</a>
+            <a href="login.html">Área do Cliente</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <p>Magnata Barber</p>
+        <h1>Nossos <span>Serviços</span></h1>
+    </section>
+
+    <main class="conteudo">
+        <div class="titulo">
+            <h2>Conheça nossos <span>serviços</span></h2>
+            <p>Qualidade, estilo e cuidado em cada atendimento.</p>
+        </div>
+
+        <div class="servicos-grid" id="listaServicos">
+
+            <div class="card">
+                <div class="icone">✂️</div>
+                <h3>Corte Masculino</h3>
+                <p>Cortes modernos e tradicionais com acabamento profissional.</p>
+                <div class="preco">R$ 40,00</div>
+            </div>
+
+            <div class="card">
+                <div class="icone">🪒</div>
+                <h3>Barba</h3>
+                <p>Modelagem e acabamento para valorizar seu visual.</p>
+                <div class="preco">R$ 30,00</div>
+            </div>
+
+            <div class="card">
+                <div class="icone">💈</div>
+                <h3>Corte + Barba</h3>
+                <p>Uma experiência completa para renovar seu estilo.</p>
+                <div class="preco">R$ 65,00</div>
+            </div>
+
+        </div>
+
+        <p class="observacao">
+            Os valores apresentados são ilustrativos e podem ser atualizados.
+        </p>
+
+        <div style="text-align: center;">
+            <a href="contato.html" class="botao">Entre em contato</a>
+        </div>
+    </main>
+
+    <footer>
+        <a href="index.html" class="logo">MAGNATA<span>.</span></a>
+        <p>© 2026 Magnata Barber. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/servicos.js"></script>
+
+</body>
+</html>
