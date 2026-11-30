@@ -7,6 +7,8 @@ const supabase = createClient(
     process.env.SUPABASE_SECRET_KEY
 );
 
+console.log('teste professor')
+
 module.exports = {
     supabase
 };
